@@ -43,7 +43,7 @@ Software Developer | Flutter & Dart | C++
 
 ### Connect With Me
 
-- GitHub: https://github.com/TEU_USERNAME
+- GitHub: https://github.com/kellykelilson53-sys
 - Website: https://zyracoding.pages.dev
 
 ---
